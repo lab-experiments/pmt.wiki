@@ -1,5 +1,3 @@
-#**Análise de Desempenho tempo/tamanho de arquivo**
-
 
 ## Arquivos de teste
 
