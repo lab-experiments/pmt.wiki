@@ -21,8 +21,8 @@
 
 Strings:                                                                                    
 - **Sequência de DNA**: CATCAT
-- **Código fonte**: normal
-- **Texto em inglês**: define
+- **Código fonte**: define
+- **Texto em inglês**: normal
 
 Texto com padrões por linha:
 - **Sequência de DNA**: 
