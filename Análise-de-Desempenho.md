@@ -1,7 +1,7 @@
 ##**Análise de Desempenho tempo/tamanho de arquivo**
 
 
-#### Arquivos de teste
+### Arquivos de teste
 
 Sequência de DNA: 
   - [dna.50MB](http://pizzachili.dcc.uchile.cl/texts/dna/dna.50MB.gz)
@@ -17,7 +17,7 @@ Texto em inglês:
 
 
 
-#### Ambiente de Teste
+### Ambiente de Teste
 
 Configuração:
 
@@ -27,3 +27,9 @@ Configuração:
 
 - **Memória**: 4GB 800 MHZ  DDRs SDRAM
 
+
+## Metodologia
+
+* Nos testes foram utilizados padrões diferentes mais com mesmo número de caracteres. Isso equivale tanto ao padrão como uma string como quanto um arquivo de padrões com cada linha sendo um padrão;
+* O calculo do tempo de execução foi realizado levando em conta o pré-processamento do algoritmo e excluindo o tempo relativo a leitura de cada linha, tentando assim minimizar ruídos referentes a outras funções como leitura de arquivo;
+* Para cada linha lida do arquivo e realizada a busca, o tempo foi armazenado e posteriormente formado para um valor total de todas as linhas do arquivo;
