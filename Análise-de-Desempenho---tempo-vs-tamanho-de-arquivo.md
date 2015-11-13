@@ -56,8 +56,8 @@ Texto com padrões por linha:
 Configuração:
 
 - **Sistema operacional**: OS X Yosemite(versão 10.10.5)
-- **Processador**: 2.4 GHz Itel Core 2 Duo
-- **Memória**: 4GB 800 MHZ  DDRs SDRAM
+- **Processador**: 2.4 GHz Intel Core 2 Duo
+- **Memória**: 4GB 1067 MHZ  DDR3 SDRAM
 
 
 ## Metodologia
