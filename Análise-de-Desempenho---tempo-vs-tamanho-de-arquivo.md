@@ -23,7 +23,7 @@
 Strings:                                                                                    
 - **Sequência de DNA**: CATCAT
 - **Código fonte**: define
-- **Texto em inglês**: normal
+- **Texto em inglês**: number
 
 Texto com padrões por linha:
 - **Sequência de DNA**: 
